@@ -1,0 +1,126 @@
+/* CSS Document */
+
+/*************** My Custom CSS *****************/
+
+
+.red_star
+{
+ color: red;
+ font-family: Tahoma,Geneva,sans-serif;
+ font-size: 8pt;
+}
+/********************************************************************************************/
+/********* x افزودن ستاره ی قرمز به آیتم های ضروری فرم ها                    ****************/
+/********* x نحوه ی استفاده   <div class="form-group required">              ****************/
+/********************************************************************************************/
+.form-group.required .control-label:after { 	/* adding red star like this: <div class="form-group required"> */
+    color: red;
+    content: "*";
+    position: absolute;
+    /* margin-left: 8px; */
+    margin-top: -4px;
+	color: red;
+	font-family: Tahoma,Geneva,sans-serif;
+	font-size: 8pt;
+}
+
+.form-control {
+	box-shadow: none;
+	border-color: #ccc;
+	border-width: 1px;
+	border-radius: 4px !important;
+	background: #f8fbf8;
+}
+
+.form-control:focus {
+	border-color: #66afe9;
+	box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 6px rgba(102,175,233,.6);
+	color: #000;
+}
+
+.form-control:hover {
+	border-color: #66afe9;
+	/*box-shadow: inset 0 1px 1px rgba(0,0,0,.075),0 0 6px rgba(102,175,233,.4);*/
+	color: #000;
+}
+
+/********************************************************************************************/
+/******* BUGFIX: Fix dropdown-menu overlaping on the bottom of table         ****************/
+/******* x اصلاح مشکل منوی بازشونده ی استفاده شده در سطرهای آخر جدول          ****************/
+/******* x در صورت بازکردن منوی بازشونده جهت مشاهده ی منو نیاز به اسکرول بود ****************/
+/******* x که با تنظیم آورفلو مشکل رفع شد.                                   ****************/
+/********************************************************************************************/
+/******* x بجای این روش بهتر است به همان جدولی که منوی بازشونده دارد مارجین از پایین داده شود  ****************/
+/*******    style="margin-bottom: 100px"                                      ***************/
+/********************************************************************************************/
+/*
+.table-responsive {
+    overflow: visible !important;
+	margin-bottom: 100px !important;
+}
+*/
+/**************************************************/
+/******* استایل دهی نمایش گرافیکی پلاک ماشین   x****/
+/**************************************************/
+
+.pelak_bg {
+	width: 300px;
+	height: 65px;
+	background-image: url('pelak_300x65.png');
+	margin: 0px auto;
+	background-size: 100% 100%;
+}
+
+.pelak_1 {
+    float: right;
+	font-size: 35px;
+	font-weight: bold;
+	height: 50px;
+	letter-spacing: 1px;
+	margin-top: 5px;
+	overflow: visible;
+	text-align: center;
+	width: 40px;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+.pelak_2 {
+	float: right;
+	font-size: 35px;
+	font-weight: bold;
+	height: 50px;
+	letter-spacing: 1px;
+	margin-top: 5px;
+	overflow: visible;
+	text-align: center;
+	width: 80px;
+	margin-left: 0px;
+	margin-right: 15px;
+}
+
+.pelak_3 {
+	width: 70px;
+	height: 40px;
+	text-align: center;
+	overflow: hidden;
+	margin-top: 15px;
+	float: right;
+	font-size: 30px;
+	font-weight: bold;
+	letter-spacing: 2px;
+}
+
+.pelak_alphabet {
+	float: right;
+	font-size: 35px;
+	font-weight: bold;
+	height: 50px;
+	letter-spacing: 1px;
+	margin-top: 8px;
+	overflow: visible;
+	text-align: center;
+	width: 50px;
+	margin-left: 0px;
+	margin-right: 0px;
+}

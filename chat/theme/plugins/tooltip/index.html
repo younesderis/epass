@@ -1,0 +1,61 @@
+<html>
+<head>
+
+	<link rel="stylesheet" href="tooltip.css" />
+
+<style>
+
+	/**
+	 * Demo styles
+	 * Not needed for tooltips to work
+	 */
+
+	/* `border-box`... ALL THE THINGS! */
+	html {
+		box-sizing: border-box;
+	}
+
+	*,
+	*:before,
+	*:after {
+		box-sizing: inherit;
+	}
+
+	body {
+		margin: 64px auto;
+		text-align: center;
+		font-size: 100%;
+		max-width: 640px;
+		width: 94%;
+	}
+
+	a:hover {
+		text-decoration: none;
+	}
+
+	header,
+	.demo,
+	.demo p {
+		margin: 4em 0;
+		text-align: center;
+	}
+</style>
+</head>
+
+<body>
+
+<h1>CSS Directional Tooltips</h1>
+
+<div class="demo">
+	<p>Data attribute only <a href="#" data-tooltip="I’m the tooltip text">Tooltip</a></p>
+	<p class="tooltip" data-tooltip="I’m the tooltip text"><code>.tooltip</code> <a href="#">Tooltip</a></p>
+	<p><code>.tooltip</code> <a href="#" class="tooltip" data-tooltip="I’m the tooltip text">Tooltip</a></p>
+	<p><code>.tooltip-top</code> <a href="#" class="tooltip-top" data-tooltip="I’m the tooltip text.">Tooltip</a></p>
+	<p><code>.tooltip-right</code> <a href="#" class="tooltip-right" data-tooltip="I’m the tooltip text.">Tooltip</a></p>
+	<p><code>.tooltip-bottom</code> <a href="#" class="tooltip-bottom" data-tooltip="I’m the tooltip text.">Tooltip</a></p>
+	<p><a href="#" class="tooltip-left" data-tooltip="I’m the tooltip text.">Tooltip</a> <code>.tooltip-left</code></p>
+</div>
+
+
+</body>
+</html>

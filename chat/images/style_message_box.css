@@ -1,0 +1,48 @@
+/* CSS Document */
+
+.info, .success, .warning, .error, .validation {
+	font: 0.7em Tahoma, sans-serif;
+	font-size: 12px;
+	font-weight:bold;
+	/*text-align: center;*/
+	
+	border: 1px solid;
+	margin-left: auto ; 
+	margin-right: auto ;
+	
+	padding:15px 50px 15px 15px;
+	background-repeat: no-repeat;
+
+  background-position: right center; 
+	}
+
+.info {
+	color: #00529B;
+	background-color: #BDE5F8;
+	background-image: url('info.png');
+	}
+
+.success {
+	color: #4F8A10;
+	background-color: #DFF2BF;
+	background-color:#b2ff43;
+	background-image:url('success.png');
+	}
+
+.warning {
+	color: #9F6000;
+	background-color: #FEEFB3;
+	background-image: url('warning.png');
+	}
+
+.error {
+	color: #D8000C;
+	background-color: #FFBABA;
+	background-image: url('error.png');
+	box-shadow: 1px 1px 2px 2px #FFBABA; 
+	}
+
+.success:hover{
+	background-color:#9de23a;  
+	color: #000000;
+}

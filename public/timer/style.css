@@ -1,0 +1,34 @@
+.timer{
+  position: relative;
+}
+
+.time {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.time{
+  font-size: 60px;
+  color: #fff;
+}
+
+svg{
+  display: inline-block;
+  vertical-align: middle;
+}
+circle{
+  stroke-width: 15px;
+  fill: transparent;
+  stroke-linecap: round;
+}
+
+#circle1{
+  stroke: #c8c8d6;
+}
+
+#circle2{
+  stroke:#076a1f;
+  transition: 1s linear;
+}

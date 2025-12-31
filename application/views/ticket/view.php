@@ -1,0 +1,92 @@
+                    <div class="content d-flex flex-column flex-column-fluid" id="kt_content">
+						<div class="toolbar" id="kt_toolbar">
+							<div id="kt_toolbar_container" class="container-fluid d-flex flex-stack">
+								<div class="page-title d-flex align-items-center flex-wrap me-3 mb-5 mb-lg-0">
+									<h1 class="d-flex text-dark fw-bolder fs-3 align-items-center my-1">تیکت</h1>
+									<span class="h-20px border-gray-300 border-start mx-4"></span>
+									<ul class="breadcrumb breadcrumb-separatorless fw-bold fs-7 my-1">										
+										<li class="breadcrumb-item"><?php echo $this->row->title; ?></li>
+										<li class="breadcrumb-item"><span class="bullet bg-gray-300 w-5px h-2px"></span></li>
+										<li class="breadcrumb-item">ثبت شده در تاریخ <?php echo jdate('Y/m/d H:i:s',$this->row->timestamp);?></li>
+										<li class="breadcrumb-item"><span class="bullet bg-gray-300 w-5px h-2px"></span></li>
+										<li class="breadcrumb-item">وضعیت <?php echo Auth::status($this->row->status,'ticket');?></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="post d-flex flex-column-fluid">
+							<div class="container-xxl">								
+								<div class="card">
+									<form class="form mb-5" method="post" enctype="multipart/form-data">
+										<div class="card-body px-lg-17">										
+											<?php echo $this->renderFeedbackMessages(); ?>
+                                            <div class="row">                                               											
+												<div class="col-12 fv-row fv-plugins-icon-container mb-3">
+                                                    <label class="fs-5 m-2">توضیحات</label>
+                                                   <textarea class="form-control form-control-solid pl-2" name="description"><?php echo (isset($_POST['description']))?safe($_POST['description']):'';?></textarea>                                                          
+                                                </div>
+												<div class="col-md-12 mb-3">
+                                                   <div class="form-row mt-2">
+                                                        <div class="notice border-secondary border border-dashed p-6">
+                                                            <div>
+                                                                <input type="file" name="file">
+                                                            </div>
+															<ul class="py-2">
+																<li>پسوند های مجاز: jpg, jpeg, jpe,png,pdf,docx,doc,zip,txt,rar</li>
+																<li>حجم مجاز: 2مگابایت</li>
+															</ul>
+														</div>										
+													</div>
+													
+                                                </div>
+                                            </div>
+										</div>
+                                        <div class="card-footer px-17">	
+                                            <div class="form-row mt-3 justify-content-end">
+                                                <input type="hidden" name="token" value="<?php echo token();?>">
+												<button class="btn btn-danger ml-2"
+														type="submit"
+														name="submit"
+														value="response">
+                                                        <i class="fa fa-save"></i>
+                                                    ذخیره تیکت
+                                               </button>
+                                                <a href="<?php echo URL; ?>client/ticket"  class="btn btn-danger"><i class="fa fa-arrow-right"></i> بازگشت</a>
+                                            </div>
+                                        </div>
+                                    </form>                                   
+                                </div>
+								<?php
+									if(!empty($this->rows))
+									{
+										foreach($this->rows as $row)
+										{
+										?>
+											<div class="my-5">
+												<div class="card card-bordered w-100">
+													<div class="card-body">
+														<div class="w-100 d-flex flex-stack mb-8">
+															<div class="d-flex align-items-center f">
+																<div class="d-flex flex-column fw-bold fs-5 text-gray-600 text-dark">
+																	<div class="d-flex align-items-center">
+																		<a href="#" class="text-gray-800 fw-bolder text-hover-primary fs-5 me-3"><?php echo Auth::_get_('user_fullname',$row->uid);?></a>
+																		<span class="m-0"></span>
+																	</div>
+																	<span class="text-muted fw-bold fs-6"><?php echo time2str($row->timestamp);?></span>
+																</div>
+															</div>
+															<div class="m-0">
+																<?php if(!empty($row->attach) and file_exists("upload/{$row->attach}")){?><a href="<?php echo URL."upload/{$row->attach}"; ?>" class="btn btn-color-gray-400 btn-active-color-danger p-0" target="_blank"><i class="mdi mdi-download"></i> دانلود کنید</a><?php }?>
+															</div>
+														</div>
+														<p class="fw-normal fs-5 text-gray-700 m-0"><?php echo $row->description;?></p>
+													</div>
+												</div>
+											</div>													
+										<?php									
+										}
+									}
+									?>
+                            </div>
+                        </div>
+                    </div>

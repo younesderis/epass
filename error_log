@@ -1,0 +1,51 @@
+[18-Sep-2024 20:04:23 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 4
+[18-Sep-2024 20:05:29 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 4
+[18-Sep-2024 20:06:28 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:4
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 4
+[18-Sep-2024 20:06:50 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:8
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 8
+[18-Sep-2024 20:09:14 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:8
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 8
+[18-Sep-2024 20:09:26 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:8
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 8
+[18-Sep-2024 20:12:27 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:8
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 8
+[18-Sep-2024 20:12:38 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:5
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 5
+[18-Sep-2024 20:24:05 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:5
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 5
+[18-Sep-2024 20:26:55 Asia/Tehran] PHP Warning:  Undefined array key "temp_name" in /home3/getixoga/epass.6234.ir/server.php on line 4
+[18-Sep-2024 21:26:18 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: fwrite(): Argument #2 ($data) must be of type string, array given in /home3/getixoga/epass.6234.ir/server.php:7
+Stack trace:
+#0 /home3/getixoga/epass.6234.ir/server.php(7): fwrite(Resource id #3, Array)
+#1 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 7
+[18-Sep-2024 21:28:54 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:10
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 10
+[18-Sep-2024 21:30:01 Asia/Tehran] PHP Warning:  Undefined variable $file1 in /home3/getixoga/epass.6234.ir/server.php on line 7
+[18-Sep-2024 21:30:01 Asia/Tehran] PHP Fatal error:  Uncaught TypeError: Cannot access offset of type string on string in /home3/getixoga/epass.6234.ir/server.php:10
+Stack trace:
+#0 {main}
+  thrown in /home3/getixoga/epass.6234.ir/server.php on line 10
